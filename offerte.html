@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mamma Pizza! Pizzeria italiana, menù e prenotazioni dimostrative.">
+    <title>Offerte | Mamma Pizza!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+    <a class="brand" href="index.php"><img src="images/logo.png" alt="Logo Mamma Pizza"><span>Mamma Pizza!</span></a>
+
+    <!-- Menù per il telefono: la checkbox nascosta apre e chiude il menù (vedi style.css) -->
+    <input type="checkbox" id="nav-toggle" class="nav-check">
+    <label for="nav-toggle" class="nav-toggle" aria-label="Apri menù">☰</label>
+
+    <nav id="site-nav" aria-label="Navigazione principale">
+        <a href="index.php">Home</a>
+        <a href="menu.php">Il menù</a>
+        <a href="chi-siamo.html">Chi siamo</a>
+        <a href="offerte.html" class="active">Offerte</a>
+        <a href="contatti.php">Contatti</a>
+        <a href="carrello.php" class="cart-trigger">🛒 Carrello</a>
+    </nav>
+</header>
+<main>
+    <section class="page-hero">
+        <span class="eyebrow">Proposte speciali</span>
+        <h1>Le offerte del momento</h1>
+        <p>Idee promozionali create per la dimostrazione scolastica.</p>
+    </section>
+
+    <section class="section offer-grid">
+        <article class="offer">
+            <img src="images/margherita.jpg" alt="Pizza margherita">
+            <div>
+                <span class="eyebrow">Offerta esempio</span>
+                <h2>Serata classica</h2>
+                <p>Margherita + Coca-Cola</p>
+                <strong>8,00 €</strong>
+                <p class="muted">Prezzo combinato dimostrativo, non applicato automaticamente al carrello.</p>
+                <a href="menu.php" class="btn">Vai al menù</a>
+            </div>
+        </article>
+        <article class="offer">
+            <img src="images/dolci.jpg" alt="Dolci assortiti">
+            <div>
+                <span class="eyebrow">Offerta esempio</span>
+                <h2>Dolce finale</h2>
+                <p>Una pizza e un tiramisù da condividere.</p>
+                <strong>Scopri il menù</strong>
+                <p class="muted">Proposta illustrativa senza sconto automatico.</p>
+                <a href="menu.php" class="btn">Scegli i prodotti</a>
+            </div>
+        </article>
+    </section>
+</main>
+<footer>
+    <div>
+        <strong>Mamma Pizza!</strong>
+        <p>Il gusto della tradizione, la bontà della pizza.</p>
+        <small>Progetto scolastico dimostrativo. Nessun ordine o prenotazione reale.</small>
+    </div>
+    <div>
+        <strong>Realizzato da</strong>
+        <p>Mariastella Brancati · Leonardo Caruso · Esmeralda Catizone · Francesca Moroni · Nicoletta Pisani</p>
+    </div>
+</footer>
+</body>
+</html>
