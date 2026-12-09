@@ -1,0 +1,378 @@
+[
+  {
+    "id": 1,
+    "name": "Margherita",
+    "description": "Pomodoro, mozzarella, basilico",
+    "price": 6,
+    "category": "Pizze classiche",
+    "image": "images/pizza-01.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Marinara",
+    "description": "Pomodoro, aglio, origano, olio",
+    "price": 5,
+    "category": "Pizze classiche",
+    "image": "images/pizza-02.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Napoli",
+    "description": "Pomodoro, mozzarella di bufala, basilico",
+    "price": 7.5,
+    "category": "Pizze classiche",
+    "image": "images/pizza-03.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Diavola",
+    "description": "Pomodoro, mozzarella, salame piccante",
+    "price": 8,
+    "category": "Pizze classiche",
+    "image": "images/pizza-04.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Prosciutto",
+    "description": "Pomodoro, mozzarella, prosciutto cotto",
+    "price": 7.5,
+    "category": "Pizze classiche",
+    "image": "images/pizza-05.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Funghi",
+    "description": "Pomodoro, mozzarella, funghi",
+    "price": 7.5,
+    "category": "Pizze classiche",
+    "image": "images/pizza-06.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Capricciosa",
+    "description": "Pomodoro, mozzarella, prosciutto, funghi, carciofi, olive",
+    "price": 9,
+    "category": "Pizze classiche",
+    "image": "images/pizza-07.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Quattro Formaggi",
+    "description": "Mozzarella, gorgonzola, fontina, parmigiano",
+    "price": 9,
+    "category": "Pizze classiche",
+    "image": "images/pizza-08.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Boscaiola",
+    "description": "Mozzarella, funghi, salsiccia",
+    "price": 9.5,
+    "category": "Pizze speciali",
+    "image": "images/pizza-09.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Pistacchiosa",
+    "description": "Mozzarella, mortadella, crema di pistacchio",
+    "price": 11,
+    "category": "Pizze speciali",
+    "image": "images/pizza-10.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Delicata",
+    "description": "Mozzarella, zucchine, prosciutto cotto",
+    "price": 9,
+    "category": "Pizze speciali",
+    "image": "images/pizza-11.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Gustosa",
+    "description": "Pomodoro, mozzarella, salsiccia, cipolla",
+    "price": 9.5,
+    "category": "Pizze speciali",
+    "image": "images/pizza-12.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Tricolore",
+    "description": "Pomodoro, mozzarella, rucola, pomodorini",
+    "price": 9,
+    "category": "Pizze speciali",
+    "image": "images/pizza-13.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Bianca Semplice",
+    "description": "Mozzarella, olio, origano",
+    "price": 6,
+    "category": "Pizze bianche",
+    "image": "images/pizza-14.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Patate e Salsiccia",
+    "description": "Mozzarella, patate, salsiccia",
+    "price": 9,
+    "category": "Pizze bianche",
+    "image": "images/pizza-15.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Speck e Brie",
+    "description": "Mozzarella, speck, brie",
+    "price": 10,
+    "category": "Pizze bianche",
+    "image": "images/pizza-16.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Quattro Stagioni Bianca",
+    "description": "Mozzarella, funghi, carciofi, prosciutto",
+    "price": 9.5,
+    "category": "Pizze bianche",
+    "image": "images/pizza-17.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Patatine fritte",
+    "description": "Sfiziosità da condividere",
+    "price": 3.5,
+    "category": "Fritti e antipasti",
+    "image": "images/prodotto-18.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Crocchette di patate",
+    "description": "Sfiziosità da condividere",
+    "price": 3,
+    "category": "Fritti e antipasti",
+    "image": "images/prodotto-19.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Arancini",
+    "description": "Sfiziosità da condividere",
+    "price": 2.5,
+    "category": "Fritti e antipasti",
+    "image": "images/prodotto-20.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Mozzarelline fritte",
+    "description": "Sfiziosità da condividere",
+    "price": 4,
+    "category": "Fritti e antipasti",
+    "image": "images/prodotto-21.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Olive ascolane",
+    "description": "Sfiziosità da condividere",
+    "price": 4,
+    "category": "Fritti e antipasti",
+    "image": "images/prodotto-22.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Bruschette al pomodoro",
+    "description": "Sfiziosità da condividere",
+    "price": 4.5,
+    "category": "Fritti e antipasti",
+    "image": "images/prodotto-23.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Frittura mista",
+    "description": "Sfiziosità da condividere",
+    "price": 7,
+    "category": "Fritti e antipasti",
+    "image": "images/prodotto-24.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Tiramisù",
+    "description": "Un dolce finale da gustare",
+    "price": 4.5,
+    "category": "Dolci",
+    "image": "images/prodotto-25.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Cheesecake",
+    "description": "Un dolce finale da gustare",
+    "price": 4.5,
+    "category": "Dolci",
+    "image": "images/prodotto-26.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Panna cotta",
+    "description": "Un dolce finale da gustare",
+    "price": 4,
+    "category": "Dolci",
+    "image": "images/prodotto-27.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Pizza alla Nutella",
+    "description": "Un dolce finale da gustare",
+    "price": 6,
+    "category": "Dolci",
+    "image": "images/prodotto-28.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Tartufo al cioccolato",
+    "description": "Un dolce finale da gustare",
+    "price": 4.5,
+    "category": "Dolci",
+    "image": "images/prodotto-29.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Acqua naturale 0,5 L",
+    "description": "",
+    "price": 1,
+    "category": "Acqua",
+    "image": "images/prodotto-30.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Acqua frizzante 0,5 L",
+    "description": "",
+    "price": 1,
+    "category": "Acqua",
+    "image": "images/prodotto-31.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Acqua naturale 1 L",
+    "description": "",
+    "price": 2,
+    "category": "Acqua",
+    "image": "images/prodotto-32.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Acqua frizzante 1 L",
+    "description": "",
+    "price": 2,
+    "category": "Acqua",
+    "image": "images/prodotto-33.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Coca-Cola",
+    "description": "",
+    "price": 2.5,
+    "category": "Bibite",
+    "image": "images/prodotto-34.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Coca-Cola Zero",
+    "description": "",
+    "price": 2.5,
+    "category": "Bibite",
+    "image": "images/prodotto-35.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Fanta",
+    "description": "",
+    "price": 2.5,
+    "category": "Bibite",
+    "image": "images/prodotto-36.jpg"
+  },
+  {
+    "id": 37,
+    "name": "Sprite",
+    "description": "",
+    "price": 2.5,
+    "category": "Bibite",
+    "image": "images/prodotto-37.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Estathé al limone",
+    "description": "",
+    "price": 2.5,
+    "category": "Bibite",
+    "image": "images/prodotto-38.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Estathé alla pesca",
+    "description": "",
+    "price": 2.5,
+    "category": "Bibite",
+    "image": "images/prodotto-39.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Aranciata",
+    "description": "",
+    "price": 2.5,
+    "category": "Bibite",
+    "image": "images/prodotto-40.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Birra chiara 33 cl",
+    "description": "",
+    "price": 3,
+    "category": "Birre",
+    "image": "images/prodotto-41.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Birra rossa 33 cl",
+    "description": "",
+    "price": 3.5,
+    "category": "Birre",
+    "image": "images/prodotto-42.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Birra analcolica 33 cl",
+    "description": "",
+    "price": 3,
+    "category": "Birre",
+    "image": "images/prodotto-43.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Birra chiara 66 cl",
+    "description": "",
+    "price": 4.5,
+    "category": "Birre",
+    "image": "images/prodotto-44.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Caffè",
+    "description": "",
+    "price": 1.2,
+    "category": "Caffetteria",
+    "image": "images/prodotto-45.jpg"
+  },
+  {
+    "id": 46,
+    "name": "Caffè decaffeinato",
+    "description": "",
+    "price": 1.5,
+    "category": "Caffetteria",
+    "image": "images/prodotto-46.jpg"
+  },
+  {
+    "id": 47,
+    "name": "Cappuccino",
+    "description": "",
+    "price": 1.8,
+    "category": "Caffetteria",
+    "image": "images/prodotto-47.jpg"
+  }
+]
